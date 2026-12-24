@@ -1,0 +1,8 @@
+{
+  "name": "riverbend-library-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Riverbend Community Library demo app: static front-end in static/, served by server.py",
+  "main": "static/app.js",
+  "scripts": { "start": "python server.py" }
+}
